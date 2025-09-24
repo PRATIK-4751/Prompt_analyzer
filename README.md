@@ -1,9 +1,13 @@
 # Prompt Structurer & Analyzer
 
-[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/PRATIK-4751/Prompt_analyzer)
+<div align="center">
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
+
+</div>
 
 Transform your messy prompts into clean, structured formats that get better AI responses. This tool helps reduce AI hallucinations, saves tokens, and makes your prompts work better every time.
 
@@ -229,28 +233,6 @@ ollama list
 - Pick simpler models for basic tasks
 - Keep an eye on token usage
 - Use local models when possible for privacy
-
-## Want to Contribute?
-
-We welcome contributions! Here's how you can help:
-
-### Development Setup
-```bash
-git clone https://github.com/PRATIK-4751/Prompt_analyzer.git
-cd Prompt_analyzer
-pip install -r requirements-dev.txt
-```
-
-### Contribution Guidelines
-- Follow PEP 8 style guidelines
-- Add tests for new features
-- Update documentation as needed
-- Submit pull requests with clear descriptions
-
-### Feature Requests
-- Open GitHub issues for new feature suggestions
-- Provide detailed use case descriptions
-- Include mockups or examples when applicable
 
 ## Contact & Support
 
